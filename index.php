@@ -102,7 +102,7 @@ include "koneksi.php";
         </div>
         <img
           class="img-fluid w-50 d-none d-sm-block rounded"
-          src="img/home.jpeg"
+          src="home.jpeg"
           alt="Hero Image" />
       </div>
     </div>
